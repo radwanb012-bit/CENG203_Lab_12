@@ -15,7 +15,7 @@ void runWeek05()
     cout << "[Q1]" << endl;
     countdown(3);
 
-    // ---------- Q2: infinite recursion ----------
+    // ---------- Q2: infinite recursion ----------//
     // buggyCountdown(3);           // Q2: uncomment, run, comment again
     cout << "[Q2] fixedCountdown: ";
     fixedCountdown(3);
